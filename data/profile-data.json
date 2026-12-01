@@ -1,7 +1,7 @@
 {
   "username": "Chi-An-Chen",
   "display_name": "Chi-An Chen",
-  "generated_at": "2026-11-30T00:40:04+00:00",
+  "generated_at": "2026-12-01T08:20:57+00:00",
   "repository_count": 62,
   "public_count": 17,
   "private_count": 45,
@@ -9,27 +9,27 @@
   "archived_count": 0,
   "repositories_with_code": 58,
   "includes_private": true,
-  "total_bytes": 268160087,
+  "total_bytes": 268432677,
   "languages": [
     {
       "name": "Python",
-      "bytes": 119104324,
+      "bytes": 119324608,
       "repositories": 56
     },
     {
       "name": "HTML",
-      "bytes": 83568833,
-      "repositories": 15
+      "bytes": 83575911,
+      "repositories": 17
     },
     {
       "name": "Jupyter Notebook",
-      "bytes": 39088923,
+      "bytes": 39098799,
       "repositories": 14
     },
     {
       "name": "JavaScript",
-      "bytes": 17006024,
-      "repositories": 10
+      "bytes": 17024678,
+      "repositories": 12
     },
     {
       "name": "TeX",
@@ -43,8 +43,8 @@
     },
     {
       "name": "CSS",
-      "bytes": 1050104,
-      "repositories": 10
+      "bytes": 1066121,
+      "repositories": 11
     },
     {
       "name": "Rich Text Format",
@@ -73,7 +73,7 @@
     },
     {
       "name": "Shell",
-      "bytes": 160456,
+      "bytes": 161137,
       "repositories": 24
     },
     {
