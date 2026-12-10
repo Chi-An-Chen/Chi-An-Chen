@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="498" height="388" viewBox="0 0 498 388" role="img" aria-labelledby="title description">
 <title id="title">Chi-An-Chen — contribution skyline</title>
-<desc id="description">1,971 contributions from 2025-12-07 to 2026-12-10. Weeks run left to right in each band, Sunday first. Higher suns mean more contributions. Sun shading also follows the count. Gold marks peak days. Bottom ticks mark the first week of each month.</desc>
+<desc id="description">1,973 contributions from 2025-12-07 to 2026-12-10. Weeks run left to right in each band, Sunday first. Higher suns mean more contributions. Sun shading also follows the count. Gold marks peak days. Bottom ticks mark the first week of each month.</desc>
 <style>.rim-tone{stop-color:#7c8f9d}
 .rim-base{stop-color:#131a24}
 .plate{fill:#131a24}
@@ -1322,6 +1322,8 @@
 <g clip-path="url(#skyline)"><circle class="sun sun-15" cy="3.037" r="7.1" style="animation-delay:0.920s"/></g>
 <path class="reflection" d="M-2.43 8h4.85" stroke-width=".72"/>
 <path class="horizon" d="M-7.2 5.6h14.4" stroke-width="1.2"/></g>
-<g class="day" transform="translate(465 319)"><title>2026-12-10: 0 contributions</title>
-<path class="horizon" d="M-2.5 5.6h5" stroke-width="1.2"/></g>
+<g class="day active" transform="translate(465 319)"><title>2026-12-10: 2 contributions</title>
+<g clip-path="url(#skyline)"><circle class="sun sun-2" cy="5.807" r="7.1" style="animation-delay:0.920s"/></g>
+<path class="reflection" d="M-1.77 8h3.55" stroke-width=".72"/>
+<path class="horizon" d="M-7.2 5.6h14.4" stroke-width="1.2"/></g>
 </svg>
