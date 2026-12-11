@@ -1,7 +1,7 @@
 {
   "username": "Chi-An-Chen",
   "display_name": "Chi-An Chen",
-  "generated_at": "2026-12-11T02:29:59+00:00",
+  "generated_at": "2026-12-11T08:54:18+00:00",
   "repository_count": 64,
   "public_count": 17,
   "private_count": 47,
@@ -9,21 +9,21 @@
   "archived_count": 0,
   "repositories_with_code": 60,
   "includes_private": true,
-  "total_bytes": 371120760,
+  "total_bytes": 372220988,
   "languages": [
     {
       "name": "Python",
-      "bytes": 125799253,
+      "bytes": 126647295,
       "repositories": 58
     },
     {
       "name": "TypeScript",
-      "bytes": 85616212,
+      "bytes": 85637885,
       "repositories": 2
     },
     {
       "name": "HTML",
-      "bytes": 84111639,
+      "bytes": 84180593,
       "repositories": 19
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 25707091,
+      "bytes": 25831063,
       "repositories": 15
     },
     {
@@ -48,12 +48,12 @@
     },
     {
       "name": "CSS",
-      "bytes": 1455352,
+      "bytes": 1490185,
       "repositories": 13
     },
     {
       "name": "Shell",
-      "bytes": 480142,
+      "bytes": 482896,
       "repositories": 25
     },
     {
