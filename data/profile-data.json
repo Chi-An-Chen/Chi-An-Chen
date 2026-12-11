@@ -1,25 +1,30 @@
 {
   "username": "Chi-An-Chen",
   "display_name": "Chi-An Chen",
-  "generated_at": "2026-12-10T07:21:50+00:00",
-  "repository_count": 63,
+  "generated_at": "2026-12-11T02:29:59+00:00",
+  "repository_count": 64,
   "public_count": 17,
-  "private_count": 46,
+  "private_count": 47,
   "fork_count": 0,
   "archived_count": 0,
-  "repositories_with_code": 59,
+  "repositories_with_code": 60,
   "includes_private": true,
-  "total_bytes": 275953999,
+  "total_bytes": 371120760,
   "languages": [
     {
       "name": "Python",
-      "bytes": 125720638,
-      "repositories": 57
+      "bytes": 125799253,
+      "repositories": 58
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 85616212,
+      "repositories": 2
     },
     {
       "name": "HTML",
-      "bytes": 83817909,
-      "repositories": 18
+      "bytes": 84111639,
+      "repositories": 19
     },
     {
       "name": "Jupyter Notebook",
@@ -28,8 +33,8 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 17713976,
-      "repositories": 14
+      "bytes": 25707091,
+      "repositories": 15
     },
     {
       "name": "TeX",
@@ -43,12 +48,22 @@
     },
     {
       "name": "CSS",
-      "bytes": 1252275,
-      "repositories": 12
+      "bytes": 1455352,
+      "repositories": 13
+    },
+    {
+      "name": "Shell",
+      "bytes": 480142,
+      "repositories": 25
     },
     {
       "name": "Rich Text Format",
       "bytes": 441608,
+      "repositories": 1
+    },
+    {
+      "name": "MDX",
+      "bytes": 441457,
       "repositories": 1
     },
     {
@@ -62,14 +77,14 @@
       "repositories": 2
     },
     {
+      "name": "Rust",
+      "bytes": 269950,
+      "repositories": 2
+    },
+    {
       "name": "C",
       "bytes": 257267,
       "repositories": 5
-    },
-    {
-      "name": "Shell",
-      "bytes": 168979,
-      "repositories": 24
     },
     {
       "name": "Go",
@@ -78,8 +93,8 @@
     },
     {
       "name": "Swift",
-      "bytes": 126360,
-      "repositories": 3
+      "bytes": 137954,
+      "repositories": 4
     },
     {
       "name": "Java",
@@ -107,14 +122,14 @@
       "repositories": 2
     },
     {
-      "name": "Rust",
-      "bytes": 50557,
+      "name": "Dockerfile",
+      "bytes": 26222,
       "repositories": 1
     },
     {
-      "name": "TypeScript",
-      "bytes": 43489,
-      "repositories": 1
+      "name": "PowerShell",
+      "bytes": 22272,
+      "repositories": 4
     },
     {
       "name": "Objective-C++",
@@ -140,11 +155,6 @@
       "name": "Solidity",
       "bytes": 7649,
       "repositories": 1
-    },
-    {
-      "name": "PowerShell",
-      "bytes": 6600,
-      "repositories": 3
     },
     {
       "name": "Jinja",

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="966" height="190" viewBox="0 0 966 190" role="img" aria-labelledby="title description">
 <title id="title">Chi-An-Chen — contribution skyline</title>
-<desc id="description">1,973 contributions from 2025-12-07 to 2026-12-10. Weeks run left to right in each band, Sunday first. Higher suns mean more contributions. Sun shading also follows the count. Gold marks peak days. Bottom ticks mark the first week of each month.</desc>
+<desc id="description">1,977 contributions from 2025-12-07 to 2026-12-11. Weeks run left to right in each band, Sunday first. Higher suns mean more contributions. Sun shading also follows the count. Gold marks peak days. Bottom ticks mark the first week of each month.</desc>
 <style>.rim-tone{stop-color:#7c8f9d}
 .rim-base{stop-color:#131a24}
 .plate{fill:#131a24}
@@ -1322,8 +1322,12 @@
 <g clip-path="url(#skyline)"><circle class="sun sun-15" cy="3.037" r="7.1" style="animation-delay:0.920s"/></g>
 <path class="reflection" d="M-2.43 8h4.85" stroke-width=".72"/>
 <path class="horizon" d="M-7.2 5.6h14.4" stroke-width="1.2"/></g>
-<g class="day active" transform="translate(951 121)"><title>2026-12-10: 2 contributions</title>
-<g clip-path="url(#skyline)"><circle class="sun sun-2" cy="5.807" r="7.1" style="animation-delay:0.920s"/></g>
-<path class="reflection" d="M-1.77 8h3.55" stroke-width=".72"/>
+<g class="day active" transform="translate(951 121)"><title>2026-12-10: 3 contributions</title>
+<g clip-path="url(#skyline)"><circle class="sun sun-3" cy="5.449" r="7.1" style="animation-delay:0.920s"/></g>
+<path class="reflection" d="M-1.86 8h3.72" stroke-width=".72"/>
+<path class="horizon" d="M-7.2 5.6h14.4" stroke-width="1.2"/></g>
+<g class="day active" transform="translate(951 147)"><title>2026-12-11: 3 contributions</title>
+<g clip-path="url(#skyline)"><circle class="sun sun-3" cy="5.449" r="7.1" style="animation-delay:0.920s"/></g>
+<path class="reflection" d="M-1.86 8h3.72" stroke-width=".72"/>
 <path class="horizon" d="M-7.2 5.6h14.4" stroke-width="1.2"/></g>
 </svg>

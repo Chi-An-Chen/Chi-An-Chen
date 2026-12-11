@@ -16,7 +16,7 @@
 <symbol id="chip" viewBox="0 0 32 32"><rect x="8" y="8" width="16" height="16" rx="3"/><path d="M12 3v5M20 3v5M12 24v5M20 24v5M3 12h5M3 20h5M24 12h5M24 20h5"/><rect x="12" y="12" width="8" height="8" rx="1"/></symbol>
 </defs>
 <title id="title">Chi-An Chen — development profile</title>
-<desc id="description">63 owned repositories, 17 public, 46 private. Language percentages use GitHub code bytes across owned public and private repositories. Python 46.31%, HTML 30.87%, Jupyter Notebook 14.40%, JavaScript 6.52%, C++ 0.57%, Other 1.32%</desc>
+<desc id="description">64 owned repositories, 17 public, 47 private. Language percentages use GitHub code bytes across owned public and private repositories. Python 34.31%, TypeScript 23.35%, HTML 22.94%, Jupyter Notebook 10.66%, JavaScript 7.01%, Other 1.72%</desc>
 <style>.plate{fill:#131a24}
 .glass-tile{fill:#202833}
 .glass-rule{stroke:#7c8f9d}
@@ -63,13 +63,13 @@ text[fill="#f6ad55"],.b[fill="#39d353"]{fill:#52370a}}
 <text x="36" y="223" font-size="23" fill="#c1ccd9" font-weight="400" text-anchor="start" >Computer vision · Generative AI · Edge systems</text>
 </g><g class="enter stagger">
 <rect x="36" y="246" width="236" height="77" rx="22" class="glass-tile"/>
-<text x="54" y="286" font-size="40" fill="#e6edf3" font-weight="650" text-anchor="start" >63</text>
+<text x="54" y="286" font-size="40" fill="#e6edf3" font-weight="650" text-anchor="start" >64</text>
 <text x="54" y="317" font-size="15" fill="#97a6b8" font-weight="600" text-anchor="start" letter-spacing="1">REPOSITORIES</text>
 <rect x="302" y="246" width="236" height="77" rx="22" class="glass-tile"/>
 <text x="320" y="286" font-size="40" fill="#e6edf3" font-weight="650" text-anchor="start" >17</text>
 <text x="320" y="317" font-size="15" fill="#97a6b8" font-weight="600" text-anchor="start" letter-spacing="1">PUBLIC</text>
 <rect x="568" y="246" width="236" height="77" rx="22" class="glass-tile"/>
-<text x="586" y="286" font-size="40" fill="#e6edf3" font-weight="650" text-anchor="start" >46</text>
+<text x="586" y="286" font-size="40" fill="#e6edf3" font-weight="650" text-anchor="start" >47</text>
 <text x="586" y="317" font-size="15" fill="#97a6b8" font-weight="600" text-anchor="start" letter-spacing="1">PRIVATE</text>
 <text x="36" y="373" font-size="18" fill="#a2b0c2" font-weight="600" text-anchor="start" letter-spacing="1.5">PROJECT EXPERIENCE</text>
 <rect x="36" y="390" width="376" height="96" rx="22" class="glass-tile"/>
@@ -94,36 +94,36 @@ text[fill="#f6ad55"],.b[fill="#39d353"]{fill:#52370a}}
 <text x="444" y="583" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >ONNX / TensorRT / Jetson</text>
 </g><g class="enter later">
 <text x="36" y="634" font-size="29" fill="#e6edf3" font-weight="650" text-anchor="start" >Languages</text>
-<text x="804" y="634" font-size="20" fill="#a2b0c2" font-weight="400" text-anchor="end" >31 languages</text>
+<text x="804" y="634" font-size="20" fill="#a2b0c2" font-weight="400" text-anchor="end" >33 languages</text>
 <text x="36" y="663" font-size="20" fill="#a2b0c2" font-weight="400" text-anchor="start" >Code share · public + private</text>
 <rect x="36" y="676" width="768" height="20" rx="10" fill="#283341"/>
 <g clip-path="url(#bar)"><g class="scan">
-<rect x="36.0000" y="676" width="355.6432" height="20" fill="#80a2bf"/>
-<rect x="391.6432" y="676" width="237.1072" height="20" fill="#c0987c"/>
-<rect x="628.7504" y="676" width="110.6041" height="20" fill="#acbda5"/>
-<rect x="739.3546" y="676" width="50.1100" height="20" fill="#c5b981"/>
-<rect x="789.4645" y="676" width="4.4030" height="20" fill="#56c8d8"/>
-<rect x="793.8675" y="676" width="10.1325" height="20" fill="#7c8798"/>
+<rect x="36.0000" y="676" width="263.4996" height="20" fill="#80a2bf"/>
+<rect x="299.4996" y="676" width="179.3321" height="20" fill="#3178c6"/>
+<rect x="478.8317" y="676" width="176.1806" height="20" fill="#c0987c"/>
+<rect x="655.0123" y="676" width="81.8965" height="20" fill="#acbda5"/>
+<rect x="736.9088" y="676" width="53.8462" height="20" fill="#c5b981"/>
+<rect x="790.7549" y="676" width="13.2451" height="20" fill="#7c8798"/>
 </g></g>
 <circle cx="43" cy="724" r="7" fill="#80a2bf"/>
 <text x="60" y="731" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >Python</text>
-<text x="402" y="731" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >46.31%</text>
-<circle cx="435" cy="724" r="7" fill="#c0987c"/>
-<text x="452" y="731" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >HTML</text>
-<text x="794" y="731" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >30.87%</text>
-<circle cx="43" cy="763" r="7" fill="#acbda5"/>
-<text x="60" y="770" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >Jupyter Notebook</text>
-<text x="402" y="770" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >14.40%</text>
-<circle cx="435" cy="763" r="7" fill="#c5b981"/>
-<text x="452" y="770" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >JavaScript</text>
-<text x="794" y="770" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >6.52%</text>
-<circle cx="43" cy="802" r="7" fill="#56c8d8"/>
-<text x="60" y="809" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >C++</text>
-<text x="402" y="809" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >0.57%</text>
+<text x="402" y="731" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >34.31%</text>
+<circle cx="435" cy="724" r="7" fill="#3178c6"/>
+<text x="452" y="731" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >TypeScript</text>
+<text x="794" y="731" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >23.35%</text>
+<circle cx="43" cy="763" r="7" fill="#c0987c"/>
+<text x="60" y="770" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >HTML</text>
+<text x="402" y="770" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >22.94%</text>
+<circle cx="435" cy="763" r="7" fill="#acbda5"/>
+<text x="452" y="770" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >Jupyter Notebook</text>
+<text x="794" y="770" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >10.66%</text>
+<circle cx="43" cy="802" r="7" fill="#c5b981"/>
+<text x="60" y="809" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >JavaScript</text>
+<text x="402" y="809" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >7.01%</text>
 <circle cx="435" cy="802" r="7" fill="#7c8798"/>
-<text x="452" y="809" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >Other (26)</text>
-<text x="794" y="809" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >1.32%</text>
+<text x="452" y="809" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >Other (28)</text>
+<text x="794" y="809" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >1.72%</text>
 </g>
-<text x="36" y="859" font-size="17" fill="#a2b0c2" font-weight="400" text-anchor="start" >GitHub code bytes · 59/63 repos with code</text>
-<text x="804" y="859" font-size="17" fill="#a2b0c2" font-weight="400" text-anchor="end" >2026-12-10 15:21 UTC+8</text>
+<text x="36" y="859" font-size="17" fill="#a2b0c2" font-weight="400" text-anchor="start" >GitHub code bytes · 60/64 repos with code</text>
+<text x="804" y="859" font-size="17" fill="#a2b0c2" font-weight="400" text-anchor="end" >2026-12-11 10:29 UTC+8</text>
 </svg>
