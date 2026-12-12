@@ -1,7 +1,7 @@
 {
   "username": "Chi-An-Chen",
   "display_name": "Chi-An Chen",
-  "generated_at": "2026-12-11T08:54:18+00:00",
+  "generated_at": "2026-12-12T09:11:08+00:00",
   "repository_count": 64,
   "public_count": 17,
   "private_count": 47,
@@ -9,21 +9,21 @@
   "archived_count": 0,
   "repositories_with_code": 60,
   "includes_private": true,
-  "total_bytes": 372220988,
+  "total_bytes": 373127302,
   "languages": [
     {
       "name": "Python",
-      "bytes": 126647295,
-      "repositories": 58
+      "bytes": 126739048,
+      "repositories": 59
     },
     {
       "name": "TypeScript",
-      "bytes": 85637885,
+      "bytes": 85731967,
       "repositories": 2
     },
     {
       "name": "HTML",
-      "bytes": 84180593,
+      "bytes": 84783074,
       "repositories": 19
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 25831063,
+      "bytes": 26010275,
       "repositories": 15
     },
     {
@@ -48,7 +48,7 @@
     },
     {
       "name": "CSS",
-      "bytes": 1490185,
+      "bytes": 1484818,
       "repositories": 13
     },
     {
@@ -112,11 +112,6 @@
       "repositories": 1
     },
     {
-      "name": "Astro",
-      "bytes": 60930,
-      "repositories": 1
-    },
-    {
       "name": "CMake",
       "bytes": 57084,
       "repositories": 2
@@ -154,6 +149,11 @@
     {
       "name": "Solidity",
       "bytes": 7649,
+      "repositories": 1
+    },
+    {
+      "name": "Astro",
+      "bytes": 5083,
       "repositories": 1
     },
     {
