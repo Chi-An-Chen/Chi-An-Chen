@@ -11,6 +11,7 @@
   <img src="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/profile.svg" width="100%" alt="Chi-An Chen — AI research and engineering. 14 Dec 2025 – 18 Dec 2026. 1,997 contributions, 247 active days. Current streak 5 days, longest 29 days. LLMs (VeriTool), VLMs (CROP), computer vision, edge and backend. 66 repositories (18 public, 48 private). Code bytes excluding TeX: Python 34.99%, TypeScript 23.01%, HTML 22.72%, Jupyter Notebook 10.46%, JavaScript 7.10%, Other 1.72%.">
 </picture>
 
+<p><strong>Repos</strong> &nbsp; <a href="https://github.com/Chi-An-Chen/LViT-CB">LViT-CB</a> &nbsp; <a href="https://github.com/Chi-An-Chen/FAHU-Mamba">FAHU-Mamba</a> &nbsp; <a href="https://github.com/Chi-An-Chen/codex-working-kit">Working Kit</a> &nbsp; &nbsp; <strong>Research</strong> &nbsp; <a href="https://chi-an-chen.github.io/personal-website/work/#detail-veritool">VeriTool</a> &nbsp; <a href="https://chi-an-chen.github.io/personal-website/work/#detail-crop">CROP</a></p>
 
 <details>
 <summary>My busiest day vs. my busiest week</summary>
@@ -40,7 +41,7 @@
 <h4>Projects &amp; tools</h4>
 <p><strong>Vision</strong> · Face ID, presentation attack detection, segmentation, object detection and <a href="https://github.com/Chi-An-Chen/CAFANet">virtual try-on</a>.</p>
 <p><strong>Applied AI</strong> · <a href="https://chi-an-chen.github.io/personal-website/work/#detail-retrieval">Admissions Q&amp;A</a> with retrieval, SQL and APIs on Cloud Run. Separate <a href="https://github.com/Chi-An-Chen/LangChain_RAG">LangChain / LangGraph demo</a>.</p>
-<p><a href="https://github.com/Chi-An-Chen/Chi-An-Chen/tree/main/data">Data snapshot</a> · Dec 19, 2026 · 00:08 UTC+8</p>
+<p><a href="https://github.com/Chi-An-Chen/Chi-An-Chen/tree/main/data">Data snapshot</a> · Dec 19, 2026 · 00:14 UTC+8</p>
 </details>
 
 <!-- profile-widgets:end -->
