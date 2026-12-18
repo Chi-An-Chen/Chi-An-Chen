@@ -60,7 +60,7 @@ text[fill="#f6ad55"],.b[fill="#39d353"]{fill:#52370a}}
 <text x="36" y="88" font-size="17" fill="#5fe3bb" font-weight="600" text-anchor="start" letter-spacing="1.8">DEVELOPER / PROJECT EXPERIENCE</text>
 <text x="36" y="149" font-size="56" fill="#e6edf3" font-weight="750" text-anchor="start" >Chi-An Chen</text>
 <text x="38" y="185" font-size="23" fill="#a1adbd" font-weight="400" text-anchor="start" class="mono">@Chi-An-Chen</text>
-<text x="36" y="223" font-size="23" fill="#c1ccd9" font-weight="400" text-anchor="start" >Computer vision · Generative AI · Edge systems</text>
+<text x="36" y="223" font-size="23" fill="#c1ccd9" font-weight="400" text-anchor="start" >LLMs · VLMs · Computer vision · Edge systems</text>
 </g><g class="enter stagger">
 <rect x="36" y="246" width="236" height="77" rx="22" class="glass-tile"/>
 <text x="54" y="286" font-size="40" fill="#e6edf3" font-weight="650" text-anchor="start" >66</text>
@@ -73,20 +73,20 @@ text[fill="#f6ad55"],.b[fill="#39d353"]{fill:#52370a}}
 <text x="586" y="317" font-size="15" fill="#97a6b8" font-weight="600" text-anchor="start" letter-spacing="1">PRIVATE</text>
 <text x="36" y="373" font-size="18" fill="#a2b0c2" font-weight="600" text-anchor="start" letter-spacing="1.5">PROJECT EXPERIENCE</text>
 <rect x="36" y="390" width="376" height="96" rx="22" class="glass-tile"/>
-<use href="#vision" x="52" y="406" width="25" height="25" fill="none" stroke="#5fe3bb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="88" y="424" font-size="24" fill="#e6edf3" font-weight="600" text-anchor="start" >Computer Vision</text>
-<text x="52" y="450" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >Face ID / FacePAD</text>
-<text x="52" y="475" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >Segmentation / detection</text>
+<use href="#search" x="52" y="406" width="25" height="25" fill="none" stroke="#5fe3bb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="424" font-size="24" fill="#e6edf3" font-weight="600" text-anchor="start" >LLMs</text>
+<text x="52" y="450" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >Reasoning / answer verification</text>
+<text x="52" y="475" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >VeriTool</text>
 <rect x="428" y="390" width="376" height="96" rx="22" class="glass-tile"/>
 <use href="#spark" x="444" y="406" width="25" height="25" fill="none" stroke="#5fe3bb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="480" y="424" font-size="24" fill="#e6edf3" font-weight="600" text-anchor="start" >Generative AI</text>
-<text x="444" y="450" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >VLMs / virtual try-on</text>
-<text x="444" y="475" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >Model fine-tuning</text>
+<text x="480" y="424" font-size="24" fill="#e6edf3" font-weight="600" text-anchor="start" >VLMs</text>
+<text x="444" y="450" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >Visual grounding / fine-tuning</text>
+<text x="444" y="475" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >CROP</text>
 <rect x="36" y="498" width="376" height="96" rx="22" class="glass-tile"/>
-<use href="#search" x="52" y="514" width="25" height="25" fill="none" stroke="#5fe3bb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="88" y="532" font-size="24" fill="#e6edf3" font-weight="600" text-anchor="start" >RAG &amp; Retrieval</text>
-<text x="52" y="558" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >Document-grounded Q&amp;A</text>
-<text x="52" y="583" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >LangChain / LangGraph</text>
+<use href="#vision" x="52" y="514" width="25" height="25" fill="none" stroke="#5fe3bb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="532" font-size="24" fill="#e6edf3" font-weight="600" text-anchor="start" >Computer Vision</text>
+<text x="52" y="558" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >Face ID / FacePAD</text>
+<text x="52" y="583" font-size="20" fill="#b8c5d5" font-weight="400" text-anchor="start" >Segmentation / virtual try-on</text>
 <rect x="428" y="498" width="376" height="96" rx="22" class="glass-tile"/>
 <use href="#chip" x="444" y="514" width="25" height="25" fill="none" stroke="#5fe3bb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="480" y="532" font-size="24" fill="#e6edf3" font-weight="600" text-anchor="start" >Edge &amp; Backend</text>

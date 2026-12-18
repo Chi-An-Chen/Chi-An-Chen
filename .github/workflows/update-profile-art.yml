@@ -1,6 +1,6 @@
 name: Update profile art
 
-# Refreshes the contribution graph, stats and experience/language card daily.
+# Refresh the profile widgets, native README disclosures and legacy image URLs.
 # Runs daily, plus whenever you push to main, plus on-demand.
 
 "on":
@@ -56,14 +56,21 @@ jobs:
           GH_TOKEN: ${{ secrets.LANGUAGES_TOKEN }}
         run: python scripts/render_profile_svg.py --username "$GH_PROFILE_USER" --output avi-ascii.svg --snapshot data/profile-data.json
 
+      # Node is part of the hosted Ubuntu image. The renderer has no npm dependencies.
+      - name: Render the profile widgets and accessible README
+        run: node scripts/render_widgets.mjs
+
       - name: Verify account, data and published files
-        run: python scripts/check_profile.py
+        run: |
+          node --test scripts/widget*.test.mjs
+          python scripts/check_profile.py
 
       - name: Commit updated art
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- data/contributions.json data/profile-data.json contrib-heatmap.svg contrib-heatmap-mobile.svg stats.svg avi-ascii.svg
+          git add -- README.md widgets/{profile,tablet,narrow,mobile}{,-static}.svg widgets/{weeks,months}{,-mobile}.svg
           if git diff --cached --quiet; then
             echo "No profile data changed."
             exit 0

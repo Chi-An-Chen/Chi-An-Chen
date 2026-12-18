@@ -19,9 +19,9 @@ import xml.etree.ElementTree as ET
 
 # Curated experience descriptions; statistics below refresh automatically.
 EXPERIENCES = [
-    ("Computer Vision", "Face ID / FacePAD", "Segmentation / detection", "vision"),
-    ("Generative AI", "VLMs / virtual try-on", "Model fine-tuning", "spark"),
-    ("RAG & Retrieval", "Document-grounded Q&A", "LangChain / LangGraph", "search"),
+    ("LLMs", "Reasoning / answer verification", "VeriTool", "search"),
+    ("VLMs", "Visual grounding / fine-tuning", "CROP", "spark"),
+    ("Computer Vision", "Face ID / FacePAD", "Segmentation / virtual try-on", "vision"),
     ("Edge & Backend", "Go / Python services", "ONNX / TensorRT / Jetson", "chip"),
 ]
 COLORS = {
@@ -166,7 +166,7 @@ def render(data):
     text(36, 88, "DEVELOPER / PROJECT EXPERIENCE", 17, "#5fe3bb", 600, extra='letter-spacing="1.8"')
     text(36, 149, data["display_name"], 56, weight=750)
     text(38, 185, "@" + data["username"], 23, "#a1adbd", extra='class="mono"')
-    text(36, 223, "Computer vision · Generative AI · Edge systems", 23, "#c1ccd9")
+    text(36, 223, "LLMs · VLMs · Computer vision · Edge systems", 23, "#c1ccd9")
     parts.append('</g><g class="enter stagger">')
     private_label = "PRIVATE" if include_private else "PRIVATE (NOT INCLUDED)"
     private_value = data["private_count"] if include_private else "—"

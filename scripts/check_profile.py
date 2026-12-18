@@ -24,6 +24,8 @@ assert TOKEN_PATTERN.search("github_pat_" + "x" * 40)
 assert TOKEN_PATTERN.search("ghp_" + "x" * 36)
 publish_files = [ROOT / name for name in ("README.md", ".gitignore", "avi-ascii.svg", "stats.svg", "contrib-heatmap.svg", "contrib-heatmap-mobile.svg")]
 publish_files += list((ROOT / "data").glob("*.json")) + list((ROOT / "scripts").glob("*.py"))
+publish_files += list((ROOT / "widgets").glob("*.svg"))
+publish_files += list((ROOT / "scripts").glob("*.mjs")) + list((ROOT / "scripts").glob("*.css"))
 publish_files += [p for p in (ROOT / ".github").rglob("*") if p.is_file()]
 for path in publish_files:
     assert not TOKEN_PATTERN.search(path.read_text()), f"Possible GitHub key in {path.relative_to(ROOT)}; remove it before publishing."
@@ -49,8 +51,39 @@ assert contrib["total_contributions"] == sum(day["count"] for day in contrib["da
 assert contrib["total_contributions"] == sum(month["total"] for month in contrib["monthly"])
 assert aggregate["total_bytes"] == sum(lang["bytes"] for lang in aggregate["languages"])
 readme = (ROOT / "README.md").read_text()
-assert "./contributions.sh" in readme and "./links.sh" not in readme
+subprocess.run(["node", "scripts/render_widgets.mjs", "--check"], cwd=ROOT, check=True)
+assets = {p.name for p in (ROOT / "widgets").glob("*.svg")}
+refs = re.findall(r'(?:src|srcset)="https://raw\.githubusercontent\.com/Chi-An-Chen/Chi-An-Chen/main/widgets/([\w-]+\.svg)"', readme)
+assert len(refs) == 12 and assets == set(refs)
+assert readme.count("<details>") == 2 and readme.count("<picture>") == 3
+assert "prefers-reduced-motion: reduce" in readme
+for name in sorted(assets):
+    source = (ROOT / "widgets" / name).read_text(encoding="utf8")
+    root = ET.fromstring(source)
+    assert root.find("s:title", NS) is not None
+    assert "prefers-color-scheme:light" in source
+    ids = [node.get("id") for node in root.iter() if node.get("id")]
+    assert len(ids) == len(set(ids))
+    assert all(ref in ids for ref in re.findall(r"url\(#([^)]+)\)", source))
+    for node in root.iter():
+        assert node.tag.split("}")[-1].lower() not in ("script", "foreignobject", "image", "iframe")
+        assert all(not attr.lower().startswith("on") and not attr.endswith("href") for attr in node.attrib)
+    if name.startswith(("months", "weeks")):
+        continue
+    content = " ".join(root.itertext())
+    for expected in ("LLMs", "VLMs", "VeriTool", "CROP", "Computer vision", "Edge & backend",
+                     f'{contrib["total_contributions"]:,}', "Skills", "Code"):
+        assert expected in content, f"Missing label in {name}"
+    if name.endswith("-static.svg"):
+        assert "@keyframes" not in source and "animation-name:" not in source
+    else:
+        assert "prefers-reduced-motion:no-preference" in source and "infinite" not in source
+        assert all(f"animation-name:{key}" in source for key in ("verify", "locate", "maskIn", "execute"))
+        still = ET.parse(ROOT / "widgets" / name.replace(".svg", "-static.svg"))
+        texts = lambda tree: ["".join(t.itertext()) for t in tree.findall(".//s:text", NS)]
+        assert texts(root) == texts(still), f"Reduced-motion labels differ in {name}"
 
+# Keep validating the legacy image URLs consumed by existing external links.
 graph = ET.parse(ROOT / "contrib-heatmap.svg").getroot()
 mobile = ET.parse(ROOT / "contrib-heatmap-mobile.svg").getroot()
 stats = ET.parse(ROOT / "stats.svg").getroot()
@@ -67,7 +100,6 @@ for svg in (graph, mobile, stats, card):
     assert not svg.findall(".//s:foreignObject", NS)
     ids = {element.get("id") for element in svg.iter() if element.get("id")}
     assert all(ref in ids for ref in re.findall(r"url\(#([^)]*)\)", ET.tostring(svg, encoding="unicode")))
-assert 'width="97%"' in readme and readme.count('width="48%"') == 2
 assert card.attrib["viewBox"] == stats.attrib["viewBox"] == "0 0 840 880"
 def verify_calendar(graph, days, compact=False):
     cells = [g for g in graph.findall("s:g", NS) if "day" in g.get("class", "").split()]
