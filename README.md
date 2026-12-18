@@ -41,7 +41,7 @@
 <h4>Projects &amp; tools</h4>
 <p><strong>Vision</strong> · Face ID, presentation attack detection, segmentation, object detection and <a href="https://github.com/Chi-An-Chen/CAFANet">virtual try-on</a>.</p>
 <p><strong>Applied AI</strong> · <a href="https://chi-an-chen.github.io/personal-website/work/#detail-retrieval">Admissions Q&amp;A</a> with retrieval, SQL and APIs on Cloud Run. Separate <a href="https://github.com/Chi-An-Chen/LangChain_RAG">LangChain / LangGraph demo</a>.</p>
-<p><a href="https://github.com/Chi-An-Chen/Chi-An-Chen/tree/main/data">Data snapshot</a> · Dec 18, 2026 · 15:03 UTC+8</p>
+<p><a href="https://github.com/Chi-An-Chen/Chi-An-Chen/tree/main/data">Data snapshot</a> · Dec 19, 2026 · 00:08 UTC+8</p>
 </details>
 
 <!-- profile-widgets:end -->
