@@ -11,8 +11,6 @@
   <img src="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/profile.svg" width="100%" alt="Chi-An Chen — AI research and engineering. 14 Dec 2025 – 18 Dec 2026. 1,997 contributions, 247 active days. Current streak 5 days, longest 29 days. LLMs (VeriTool), VLMs (CROP), computer vision, edge and backend. 66 repositories (18 public, 48 private). Code bytes excluding TeX: Python 34.98%, TypeScript 23.00%, HTML 22.71%, Jupyter Notebook 10.45%, JavaScript 7.11%, Other 1.74%.">
 </picture>
 
-<p><strong>Repos</strong> &nbsp; <a href="https://github.com/Chi-An-Chen/LViT-CB">LViT-CB</a> &nbsp; <a href="https://github.com/Chi-An-Chen/FAHU-Mamba">FAHU-Mamba</a> &nbsp; <a href="https://github.com/Chi-An-Chen/codex-working-kit">Working Kit</a> &nbsp; &nbsp; <strong>Research</strong> &nbsp; <a href="https://chi-an-chen.github.io/personal-website/work/#detail-veritool">VeriTool</a> &nbsp; <a href="https://chi-an-chen.github.io/personal-website/work/#detail-crop">CROP</a></p>
-
 <details>
 <summary>My busiest day vs. my busiest week</summary>
 <p>
