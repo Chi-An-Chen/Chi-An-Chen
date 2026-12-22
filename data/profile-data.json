@@ -1,20 +1,20 @@
 {
   "username": "Chi-An-Chen",
   "display_name": "Chi-An Chen",
-  "generated_at": "2026-12-22T00:04:13+00:00",
-  "repository_count": 66,
+  "generated_at": "2026-12-22T22:45:01+00:00",
+  "repository_count": 67,
   "public_count": 18,
-  "private_count": 48,
+  "private_count": 49,
   "fork_count": 0,
   "archived_count": 0,
-  "repositories_with_code": 61,
+  "repositories_with_code": 62,
   "includes_private": true,
-  "total_bytes": 380385992,
+  "total_bytes": 381210848,
   "languages": [
     {
       "name": "Python",
-      "bytes": 132334526,
-      "repositories": 59
+      "bytes": 132448371,
+      "repositories": 60
     },
     {
       "name": "TypeScript",
@@ -38,8 +38,8 @@
     },
     {
       "name": "TeX",
-      "bytes": 4464350,
-      "repositories": 2
+      "bytes": 5115492,
+      "repositories": 3
     },
     {
       "name": "CSS",
@@ -53,8 +53,8 @@
     },
     {
       "name": "Shell",
-      "bytes": 504364,
-      "repositories": 25
+      "bytes": 506485,
+      "repositories": 26
     },
     {
       "name": "Rich Text Format",
@@ -68,8 +68,8 @@
     },
     {
       "name": "BibTeX Style",
-      "bytes": 297636,
-      "repositories": 1
+      "bytes": 355384,
+      "repositories": 2
     },
     {
       "name": "Cuda",
