@@ -16,7 +16,7 @@
 <symbol id="chip" viewBox="0 0 32 32"><rect x="8" y="8" width="16" height="16" rx="3"/><path d="M12 3v5M20 3v5M12 24v5M20 24v5M3 12h5M3 20h5M24 12h5M24 20h5"/><rect x="12" y="12" width="8" height="8" rx="1"/></symbol>
 </defs>
 <title id="title">Chi-An Chen — development profile</title>
-<desc id="description">67 owned repositories, 18 public, 49 private. Language percentages use GitHub code bytes across owned public and private repositories. Python 35.22%, TypeScript 22.87%, HTML 22.61%, Jupyter Notebook 10.40%, JavaScript 7.14%, Other 1.77%</desc>
+<desc id="description">68 owned repositories, 18 public, 50 private. Language percentages use GitHub code bytes across owned public and private repositories. Python 35.25%, TypeScript 22.85%, HTML 22.59%, Jupyter Notebook 10.39%, JavaScript 7.14%, Other 1.77%</desc>
 <style>.plate{fill:#131a24}
 .glass-tile{fill:#202833}
 .glass-rule{stroke:#7c8f9d}
@@ -63,13 +63,13 @@ text[fill="#f6ad55"],.b[fill="#39d353"]{fill:#52370a}}
 <text x="36" y="223" font-size="23" fill="#c1ccd9" font-weight="400" text-anchor="start" >LLMs · VLMs · Computer vision · Edge systems</text>
 </g><g class="enter stagger">
 <rect x="36" y="246" width="236" height="77" rx="22" class="glass-tile"/>
-<text x="54" y="286" font-size="40" fill="#e6edf3" font-weight="650" text-anchor="start" >67</text>
+<text x="54" y="286" font-size="40" fill="#e6edf3" font-weight="650" text-anchor="start" >68</text>
 <text x="54" y="317" font-size="15" fill="#97a6b8" font-weight="600" text-anchor="start" letter-spacing="1">REPOSITORIES</text>
 <rect x="302" y="246" width="236" height="77" rx="22" class="glass-tile"/>
 <text x="320" y="286" font-size="40" fill="#e6edf3" font-weight="650" text-anchor="start" >18</text>
 <text x="320" y="317" font-size="15" fill="#97a6b8" font-weight="600" text-anchor="start" letter-spacing="1">PUBLIC</text>
 <rect x="568" y="246" width="236" height="77" rx="22" class="glass-tile"/>
-<text x="586" y="286" font-size="40" fill="#e6edf3" font-weight="650" text-anchor="start" >49</text>
+<text x="586" y="286" font-size="40" fill="#e6edf3" font-weight="650" text-anchor="start" >50</text>
 <text x="586" y="317" font-size="15" fill="#97a6b8" font-weight="600" text-anchor="start" letter-spacing="1">PRIVATE</text>
 <text x="36" y="373" font-size="18" fill="#a2b0c2" font-weight="600" text-anchor="start" letter-spacing="1.5">PROJECT EXPERIENCE</text>
 <rect x="36" y="390" width="376" height="96" rx="22" class="glass-tile"/>
@@ -98,25 +98,25 @@ text[fill="#f6ad55"],.b[fill="#39d353"]{fill:#52370a}}
 <text x="36" y="663" font-size="20" fill="#a2b0c2" font-weight="400" text-anchor="start" >Code share · public + private</text>
 <rect x="36" y="676" width="768" height="20" rx="10" fill="#283341"/>
 <g clip-path="url(#bar)"><g class="scan">
-<rect x="36.0000" y="676" width="270.4643" height="20" fill="#80a2bf"/>
-<rect x="306.4643" y="676" width="175.6473" height="20" fill="#3178c6"/>
-<rect x="482.1116" y="676" width="173.6303" height="20" fill="#c0987c"/>
-<rect x="655.7418" y="676" width="79.8411" height="20" fill="#acbda5"/>
-<rect x="735.5830" y="676" width="54.8338" height="20" fill="#c5b981"/>
-<rect x="790.4167" y="676" width="13.5833" height="20" fill="#7c8798"/>
+<rect x="36.0000" y="676" width="270.7114" height="20" fill="#80a2bf"/>
+<rect x="306.7114" y="676" width="175.5003" height="20" fill="#3178c6"/>
+<rect x="482.2117" y="676" width="173.5231" height="20" fill="#c0987c"/>
+<rect x="655.7348" y="676" width="79.7743" height="20" fill="#acbda5"/>
+<rect x="735.5091" y="676" width="54.8631" height="20" fill="#c5b981"/>
+<rect x="790.3722" y="676" width="13.6278" height="20" fill="#7c8798"/>
 </g></g>
 <circle cx="43" cy="724" r="7" fill="#80a2bf"/>
 <text x="60" y="731" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >Python</text>
-<text x="402" y="731" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >35.22%</text>
+<text x="402" y="731" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >35.25%</text>
 <circle cx="435" cy="724" r="7" fill="#3178c6"/>
 <text x="452" y="731" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >TypeScript</text>
-<text x="794" y="731" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >22.87%</text>
+<text x="794" y="731" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >22.85%</text>
 <circle cx="43" cy="763" r="7" fill="#c0987c"/>
 <text x="60" y="770" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >HTML</text>
-<text x="402" y="770" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >22.61%</text>
+<text x="402" y="770" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >22.59%</text>
 <circle cx="435" cy="763" r="7" fill="#acbda5"/>
 <text x="452" y="770" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >Jupyter Notebook</text>
-<text x="794" y="770" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >10.40%</text>
+<text x="794" y="770" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >10.39%</text>
 <circle cx="43" cy="802" r="7" fill="#c5b981"/>
 <text x="60" y="809" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >JavaScript</text>
 <text x="402" y="809" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >7.14%</text>
@@ -124,6 +124,6 @@ text[fill="#f6ad55"],.b[fill="#39d353"]{fill:#52370a}}
 <text x="452" y="809" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >Other (28)</text>
 <text x="794" y="809" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >1.77%</text>
 </g>
-<text x="36" y="859" font-size="17" fill="#a2b0c2" font-weight="400" text-anchor="start" >GitHub code bytes · 62/67 repos with code</text>
-<text x="804" y="859" font-size="17" fill="#a2b0c2" font-weight="400" text-anchor="end" >2026-12-23 06:45 UTC+8</text>
+<text x="36" y="859" font-size="17" fill="#a2b0c2" font-weight="400" text-anchor="start" >GitHub code bytes · 63/68 repos with code</text>
+<text x="804" y="859" font-size="17" fill="#a2b0c2" font-weight="400" text-anchor="end" >2026-12-23 08:55 UTC+8</text>
 </svg>
