@@ -8,7 +8,7 @@
   <source media="(max-width: 1149px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/tablet-static.svg">
   <source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/tablet.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/profile-static.svg">
-  <img src="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/profile.svg" width="100%" alt="Chi-An Chen — AI research and engineering. 21 Dec 2025 – 23 Dec 2026. 2,013 contributions, 247 active days. Current streak 3 days, longest 29 days. LLMs (VeriTool), VLMs (CROP), computer vision, edge and backend. 68 repositories (18 public, 50 private). Code bytes excluding TeX: Python 35.25%, TypeScript 22.85%, HTML 22.59%, Jupyter Notebook 10.39%, JavaScript 7.14%, Other 1.77%.">
+  <img src="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/profile.svg" width="100%" alt="Chi-An Chen — AI research and engineering. 21 Dec 2025 – 24 Dec 2026. 2,013 contributions, 247 active days. Current streak 3 days, longest 29 days. LLMs (VeriTool), VLMs (CROP), computer vision, edge and backend. 68 repositories (18 public, 50 private). Code bytes excluding TeX: Python 35.27%, TypeScript 22.85%, HTML 22.59%, Jupyter Notebook 10.38%, JavaScript 7.14%, Other 1.77%.">
 </picture>
 
 <p><strong>Repos</strong> &nbsp; <a href="https://github.com/Chi-An-Chen/LViT-CB">LViT-CB</a> &nbsp; <a href="https://github.com/Chi-An-Chen/FAHU-Mamba">FAHU-Mamba</a> &nbsp; <a href="https://github.com/Chi-An-Chen/codex-working-kit">Working Kit</a> &nbsp; &nbsp; <strong>Research</strong> &nbsp; <a href="https://chi-an-chen.github.io/personal-website/work/#detail-veritool">VeriTool</a> &nbsp; <a href="https://chi-an-chen.github.io/personal-website/work/#detail-crop">CROP</a></p>
@@ -27,7 +27,7 @@
 <details>
 <summary>Monthly totals, languages &amp; tools</summary>
 <h4>GitHub contributions</h4>
-<p>Dec 21, 2025 – Dec 23, 2026 · 247 of 368 days active · 8.1 contributions per active day.</p>
+<p>Dec 21, 2025 – Dec 24, 2026 · 247 of 369 days active · 8.1 contributions per active day.</p>
 <p>
   <picture>
     <source media="(max-width: 700px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/months-mobile.svg">
@@ -37,11 +37,11 @@
 <p>Weeks start on Sunday. Totals for partial weeks and months cover only the dates shown. My current streak is 3 days (Dec 21–23, 2026). My longest streak was 29 days (May 18 – Jun 15, 2026).</p>
 <h4>Languages by code size</h4>
 <p>63 of 68 repositories contain code. Percentages use bytes from the default branches of my public and private repositories, excluding TeX.</p>
-<p>Python&nbsp;<strong>35.25%</strong> · TypeScript&nbsp;<strong>22.85%</strong> · HTML&nbsp;<strong>22.59%</strong> · Jupyter Notebook&nbsp;<strong>10.39%</strong> · JavaScript&nbsp;<strong>7.14%</strong> · Other&nbsp;<strong>1.77%</strong></p>
+<p>Python&nbsp;<strong>35.27%</strong> · TypeScript&nbsp;<strong>22.85%</strong> · HTML&nbsp;<strong>22.59%</strong> · Jupyter Notebook&nbsp;<strong>10.38%</strong> · JavaScript&nbsp;<strong>7.14%</strong> · Other&nbsp;<strong>1.77%</strong></p>
 <h4>Projects &amp; tools</h4>
 <p><strong>Vision</strong> · Face ID, presentation attack detection, segmentation, object detection and <a href="https://github.com/Chi-An-Chen/CAFANet">virtual try-on</a>.</p>
 <p><strong>Applied AI</strong> · <a href="https://chi-an-chen.github.io/personal-website/work/#detail-retrieval">Admissions Q&amp;A</a> with retrieval, SQL and APIs on Cloud Run. Separate <a href="https://github.com/Chi-An-Chen/LangChain_RAG">LangChain / LangGraph demo</a>.</p>
-<p><a href="https://github.com/Chi-An-Chen/Chi-An-Chen/tree/main/data">Data snapshot</a> · Dec 24, 2026 · 06:35 UTC+8</p>
+<p><a href="https://github.com/Chi-An-Chen/Chi-An-Chen/tree/main/data">Data snapshot</a> · Dec 25, 2026 · 06:30 UTC+8</p>
 </details>
 
 <!-- profile-widgets:end -->
