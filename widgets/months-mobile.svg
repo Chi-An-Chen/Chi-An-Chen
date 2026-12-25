@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="344" height="286" viewBox="0 0 344 286" role="img" aria-labelledby="title">
-<title id="title">Monthly contributions. Dec 2025 62, Jan 2026 208, Feb 2026 105, Mar 2026 99, Apr 2026 390, May 2026 178, Jun 2026 142, Jul 2026 6, Aug 2026 58, Sep 2026 196, Oct 2026 199, Nov 2026 232, Dec 2026 138.</title>
+<title id="title">Monthly contributions. Dec 2025 62, Jan 2026 208, Feb 2026 105, Mar 2026 99, Apr 2026 390, May 2026 178, Jun 2026 142, Jul 2026 6, Aug 2026 58, Sep 2026 196, Oct 2026 199, Nov 2026 232, Dec 2026 139.</title>
 <style>
 svg{background:#0d1117}
 text{font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;fill:#d9e4ef}
@@ -22,5 +22,5 @@ svg{background:#fff}text{fill:#253746}.weekday{fill:#455b6a}.axis{stroke:#455b6a
 <text x="3" y="214" class="" text-anchor="start">Sep 2026</text><rect x="87" y="204" width="105.54" height="10" rx="2" class="month"/><text x="341" y="214" class="number" text-anchor="end">196</text>
 <text x="3" y="236" class="" text-anchor="start">Oct 2026</text><rect x="87" y="226" width="107.15" height="10" rx="2" class="month"/><text x="341" y="236" class="number" text-anchor="end">199</text>
 <text x="3" y="258" class="" text-anchor="start">Nov 2026</text><rect x="87" y="248" width="124.92" height="10" rx="2" class="month"/><text x="341" y="258" class="number" text-anchor="end">232</text>
-<text x="3" y="280" class="" text-anchor="start">Dec 2026</text><rect x="87" y="270" width="74.31" height="10" rx="2" class="month"/><text x="341" y="280" class="number" text-anchor="end">138</text>
+<text x="3" y="280" class="" text-anchor="start">Dec 2026</text><rect x="87" y="270" width="74.85" height="10" rx="2" class="month"/><text x="341" y="280" class="number" text-anchor="end">139</text>
 </svg>
