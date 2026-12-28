@@ -1,19 +1,19 @@
 {
   "username": "Chi-An-Chen",
   "display_name": "Chi-An Chen",
-  "generated_at": "2026-12-27T21:53:37+00:00",
-  "repository_count": 68,
+  "generated_at": "2026-12-28T05:35:24+00:00",
+  "repository_count": 69,
   "public_count": 18,
-  "private_count": 50,
+  "private_count": 51,
   "fork_count": 0,
   "archived_count": 0,
-  "repositories_with_code": 63,
+  "repositories_with_code": 64,
   "includes_private": true,
-  "total_bytes": 381620972,
+  "total_bytes": 381740385,
   "languages": [
     {
       "name": "Python",
-      "bytes": 132774694,
+      "bytes": 132774823,
       "repositories": 61
     },
     {
@@ -48,13 +48,13 @@
     },
     {
       "name": "C++",
-      "bytes": 1556457,
-      "repositories": 6
+      "bytes": 1567853,
+      "repositories": 7
     },
     {
       "name": "Shell",
-      "bytes": 511751,
-      "repositories": 27
+      "bytes": 513205,
+      "repositories": 28
     },
     {
       "name": "Rich Text Format",
@@ -67,6 +67,11 @@
       "repositories": 1
     },
     {
+      "name": "Rust",
+      "bytes": 360359,
+      "repositories": 3
+    },
+    {
       "name": "BibTeX Style",
       "bytes": 355384,
       "repositories": 2
@@ -77,14 +82,9 @@
       "repositories": 2
     },
     {
-      "name": "Rust",
-      "bytes": 269950,
-      "repositories": 2
-    },
-    {
       "name": "C",
-      "bytes": 257267,
-      "repositories": 5
+      "bytes": 257920,
+      "repositories": 6
     },
     {
       "name": "Go",
@@ -123,8 +123,13 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 22272,
-      "repositories": 4
+      "bytes": 23193,
+      "repositories": 5
+    },
+    {
+      "name": "Objective-C",
+      "bytes": 22381,
+      "repositories": 3
     },
     {
       "name": "Objective-C++",
@@ -140,11 +145,6 @@
       "name": "MATLAB",
       "bytes": 13045,
       "repositories": 1
-    },
-    {
-      "name": "Objective-C",
-      "bytes": 7930,
-      "repositories": 2
     },
     {
       "name": "Solidity",
