@@ -1,19 +1,19 @@
 {
   "username": "Chi-An-Chen",
   "display_name": "Chi-An Chen",
-  "generated_at": "2026-12-28T05:35:24+00:00",
+  "generated_at": "2026-12-29T01:29:52+00:00",
   "repository_count": 69,
-  "public_count": 18,
-  "private_count": 51,
+  "public_count": 19,
+  "private_count": 50,
   "fork_count": 0,
   "archived_count": 0,
   "repositories_with_code": 64,
   "includes_private": true,
-  "total_bytes": 381740385,
+  "total_bytes": 383770407,
   "languages": [
     {
       "name": "Python",
-      "bytes": 132774823,
+      "bytes": 134384468,
       "repositories": 61
     },
     {
@@ -23,7 +23,7 @@
     },
     {
       "name": "HTML",
-      "bytes": 85046742,
+      "bytes": 85122462,
       "repositories": 20
     },
     {
@@ -33,27 +33,27 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 26889364,
+      "bytes": 27125571,
       "repositories": 18
     },
     {
       "name": "TeX",
-      "bytes": 5116349,
+      "bytes": 5124655,
       "repositories": 3
     },
     {
       "name": "CSS",
-      "bytes": 1776284,
+      "bytes": 1837834,
       "repositories": 15
     },
     {
       "name": "C++",
-      "bytes": 1567853,
+      "bytes": 1583211,
       "repositories": 7
     },
     {
       "name": "Shell",
-      "bytes": 513205,
+      "bytes": 517767,
       "repositories": 28
     },
     {
@@ -68,7 +68,7 @@
     },
     {
       "name": "Rust",
-      "bytes": 360359,
+      "bytes": 373092,
       "repositories": 3
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "name": "C",
-      "bytes": 257920,
+      "bytes": 259602,
       "repositories": 6
     },
     {
@@ -122,14 +122,14 @@
       "repositories": 1
     },
     {
-      "name": "PowerShell",
-      "bytes": 23193,
-      "repositories": 5
+      "name": "Objective-C",
+      "bytes": 25592,
+      "repositories": 3
     },
     {
-      "name": "Objective-C",
-      "bytes": 22381,
-      "repositories": 3
+      "name": "PowerShell",
+      "bytes": 24241,
+      "repositories": 5
     },
     {
       "name": "Objective-C++",
