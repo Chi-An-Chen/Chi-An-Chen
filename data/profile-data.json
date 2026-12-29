@@ -1,7 +1,7 @@
 {
   "username": "Chi-An-Chen",
   "display_name": "Chi-An Chen",
-  "generated_at": "2026-12-29T01:29:52+00:00",
+  "generated_at": "2026-12-29T23:06:21+00:00",
   "repository_count": 69,
   "public_count": 19,
   "private_count": 50,
@@ -9,7 +9,7 @@
   "archived_count": 0,
   "repositories_with_code": 64,
   "includes_private": true,
-  "total_bytes": 383770407,
+  "total_bytes": 383848570,
   "languages": [
     {
       "name": "Python",
@@ -48,13 +48,18 @@
     },
     {
       "name": "C++",
-      "bytes": 1583211,
+      "bytes": 1586528,
       "repositories": 7
     },
     {
       "name": "Shell",
-      "bytes": 517767,
+      "bytes": 518038,
       "repositories": 28
+    },
+    {
+      "name": "Rust",
+      "bytes": 446354,
+      "repositories": 3
     },
     {
       "name": "Rich Text Format",
@@ -65,11 +70,6 @@
       "name": "MDX",
       "bytes": 441457,
       "repositories": 1
-    },
-    {
-      "name": "Rust",
-      "bytes": 373092,
-      "repositories": 3
     },
     {
       "name": "BibTeX Style",
@@ -83,7 +83,7 @@
     },
     {
       "name": "C",
-      "bytes": 259602,
+      "bytes": 259617,
       "repositories": 6
     },
     {
@@ -117,14 +117,14 @@
       "repositories": 2
     },
     {
+      "name": "Objective-C",
+      "bytes": 26890,
+      "repositories": 3
+    },
+    {
       "name": "Dockerfile",
       "bytes": 26222,
       "repositories": 1
-    },
-    {
-      "name": "Objective-C",
-      "bytes": 25592,
-      "repositories": 3
     },
     {
       "name": "PowerShell",

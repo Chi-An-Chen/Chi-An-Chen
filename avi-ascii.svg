@@ -16,7 +16,7 @@
 <symbol id="chip" viewBox="0 0 32 32"><rect x="8" y="8" width="16" height="16" rx="3"/><path d="M12 3v5M20 3v5M12 24v5M20 24v5M3 12h5M3 20h5M24 12h5M24 20h5"/><rect x="12" y="12" width="8" height="8" rx="1"/></symbol>
 </defs>
 <title id="title">Chi-An Chen — development profile</title>
-<desc id="description">69 owned repositories, 19 public, 50 private. Language percentages use GitHub code bytes across owned public and private repositories. Python 35.49%, TypeScript 22.72%, HTML 22.48%, Jupyter Notebook 10.33%, JavaScript 7.16%, Other 1.82%</desc>
+<desc id="description">69 owned repositories, 19 public, 50 private. Language percentages use GitHub code bytes across owned public and private repositories. Python 35.48%, TypeScript 22.71%, HTML 22.48%, Jupyter Notebook 10.32%, JavaScript 7.16%, Other 1.84%</desc>
 <style>.plate{fill:#131a24}
 .glass-tile{fill:#202833}
 .glass-rule{stroke:#7c8f9d}
@@ -98,32 +98,32 @@ text[fill="#f6ad55"],.b[fill="#39d353"]{fill:#52370a}}
 <text x="36" y="663" font-size="20" fill="#a2b0c2" font-weight="400" text-anchor="start" >Code share · public + private</text>
 <rect x="36" y="676" width="768" height="20" rx="10" fill="#283341"/>
 <g clip-path="url(#bar)"><g class="scan">
-<rect x="36.0000" y="676" width="272.5695" height="20" fill="#80a2bf"/>
-<rect x="308.5695" y="676" width="174.4642" height="20" fill="#3178c6"/>
-<rect x="483.0337" y="676" width="172.6523" height="20" fill="#c0987c"/>
-<rect x="655.6860" y="676" width="79.3034" height="20" fill="#acbda5"/>
-<rect x="734.9893" y="676" width="55.0183" height="20" fill="#c5b981"/>
-<rect x="790.0076" y="676" width="13.9924" height="20" fill="#7c8798"/>
+<rect x="36.0000" y="676" width="272.5132" height="20" fill="#80a2bf"/>
+<rect x="308.5132" y="676" width="174.4282" height="20" fill="#3178c6"/>
+<rect x="482.9414" y="676" width="172.6166" height="20" fill="#c0987c"/>
+<rect x="655.5581" y="676" width="79.2870" height="20" fill="#acbda5"/>
+<rect x="734.8451" y="676" width="55.0069" height="20" fill="#c5b981"/>
+<rect x="789.8520" y="676" width="14.1480" height="20" fill="#7c8798"/>
 </g></g>
 <circle cx="43" cy="724" r="7" fill="#80a2bf"/>
 <text x="60" y="731" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >Python</text>
-<text x="402" y="731" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >35.49%</text>
+<text x="402" y="731" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >35.48%</text>
 <circle cx="435" cy="724" r="7" fill="#3178c6"/>
 <text x="452" y="731" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >TypeScript</text>
-<text x="794" y="731" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >22.72%</text>
+<text x="794" y="731" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >22.71%</text>
 <circle cx="43" cy="763" r="7" fill="#c0987c"/>
 <text x="60" y="770" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >HTML</text>
 <text x="402" y="770" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >22.48%</text>
 <circle cx="435" cy="763" r="7" fill="#acbda5"/>
 <text x="452" y="770" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >Jupyter Notebook</text>
-<text x="794" y="770" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >10.33%</text>
+<text x="794" y="770" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >10.32%</text>
 <circle cx="43" cy="802" r="7" fill="#c5b981"/>
 <text x="60" y="809" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >JavaScript</text>
 <text x="402" y="809" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >7.16%</text>
 <circle cx="435" cy="802" r="7" fill="#7c8798"/>
 <text x="452" y="809" font-size="23" fill="#e6edf3" font-weight="550" text-anchor="start" >Other (28)</text>
-<text x="794" y="809" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >1.82%</text>
+<text x="794" y="809" font-size="23" fill="#a2b0c2" font-weight="400" text-anchor="end" >1.84%</text>
 </g>
 <text x="36" y="859" font-size="17" fill="#a2b0c2" font-weight="400" text-anchor="start" >GitHub code bytes · 64/69 repos with code</text>
-<text x="804" y="859" font-size="17" fill="#a2b0c2" font-weight="400" text-anchor="end" >2026-12-29 09:29 UTC+8</text>
+<text x="804" y="859" font-size="17" fill="#a2b0c2" font-weight="400" text-anchor="end" >2026-12-30 07:06 UTC+8</text>
 </svg>
