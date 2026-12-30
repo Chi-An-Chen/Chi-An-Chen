@@ -1,7 +1,7 @@
 {
   "username": "Chi-An-Chen",
   "display_name": "Chi-An Chen",
-  "generated_at": "2026-12-29T23:06:21+00:00",
+  "generated_at": "2026-12-30T23:54:11+00:00",
   "repository_count": 69,
   "public_count": 19,
   "private_count": 50,
@@ -9,7 +9,7 @@
   "archived_count": 0,
   "repositories_with_code": 64,
   "includes_private": true,
-  "total_bytes": 383848570,
+  "total_bytes": 383972315,
   "languages": [
     {
       "name": "Python",
@@ -48,17 +48,17 @@
     },
     {
       "name": "C++",
-      "bytes": 1586528,
+      "bytes": 1636461,
       "repositories": 7
     },
     {
       "name": "Shell",
-      "bytes": 518038,
+      "bytes": 518681,
       "repositories": 28
     },
     {
       "name": "Rust",
-      "bytes": 446354,
+      "bytes": 515248,
       "repositories": 3
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "name": "C",
-      "bytes": 259617,
+      "bytes": 260175,
       "repositories": 6
     },
     {
@@ -118,7 +118,7 @@
     },
     {
       "name": "Objective-C",
-      "bytes": 26890,
+      "bytes": 30607,
       "repositories": 3
     },
     {

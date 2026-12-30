@@ -8,7 +8,7 @@
   <source media="(max-width: 1149px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/tablet-static.svg">
   <source media="(max-width: 1149px)" srcset="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/tablet.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/profile-static.svg">
-  <img src="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/profile.svg" width="100%" alt="Chi-An Chen — AI research and engineering. 28 Dec 2025 – 29 Dec 2026. 2,008 contributions, 244 active days. Current streak 2 days, longest 29 days. LLMs (VeriTool), VLMs (CROP), computer vision, edge and backend. 69 repositories (19 public, 50 private). Code bytes excluding TeX: Python 35.48%, TypeScript 22.71%, HTML 22.48%, Jupyter Notebook 10.32%, JavaScript 7.16%, Other 1.84%.">
+  <img src="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/profile.svg" width="100%" alt="Chi-An Chen — AI research and engineering. 28 Dec 2025 – 30 Dec 2026. 2,010 contributions, 245 active days. Current streak 3 days, longest 29 days. LLMs (VeriTool), VLMs (CROP), computer vision, edge and backend. 69 repositories (19 public, 50 private). Code bytes excluding TeX: Python 35.47%, TypeScript 22.70%, HTML 22.47%, Jupyter Notebook 10.32%, JavaScript 7.16%, Other 1.87%.">
 </picture>
 
 <p><strong>Repos</strong> &nbsp; <a href="https://github.com/Chi-An-Chen/LViT-CB">LViT-CB</a> &nbsp; <a href="https://github.com/Chi-An-Chen/FAHU-Mamba">FAHU-Mamba</a> &nbsp; <a href="https://github.com/Chi-An-Chen/codex-working-kit">Working Kit</a> &nbsp; &nbsp; <strong>Research</strong> &nbsp; <a href="https://chi-an-chen.github.io/personal-website/work/#detail-veritool">VeriTool</a> &nbsp; <a href="https://chi-an-chen.github.io/personal-website/work/#detail-crop">CROP</a></p>
@@ -27,21 +27,21 @@
 <details>
 <summary>Monthly totals, languages &amp; tools</summary>
 <h4>GitHub contributions</h4>
-<p>Dec 28, 2025 – Dec 29, 2026 · 244 of 367 days active · 8.2 contributions per active day.</p>
+<p>Dec 28, 2025 – Dec 30, 2026 · 245 of 368 days active · 8.2 contributions per active day.</p>
 <p>
   <picture>
     <source media="(max-width: 700px), (min-width: 768px) and (max-width: 919px)" srcset="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/months-mobile.svg">
-    <img src="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/months.svg" width="100%" alt="Monthly contributions. Dec 2025 28, Jan 2026 208, Feb 2026 105, Mar 2026 99, Apr 2026 390, May 2026 178, Jun 2026 142, Jul 2026 6, Aug 2026 58, Sep 2026 196, Oct 2026 199, Nov 2026 232, Dec 2026 167.">
+    <img src="https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets/months.svg" width="100%" alt="Monthly contributions. Dec 2025 28, Jan 2026 208, Feb 2026 105, Mar 2026 99, Apr 2026 390, May 2026 178, Jun 2026 142, Jul 2026 6, Aug 2026 58, Sep 2026 196, Oct 2026 199, Nov 2026 232, Dec 2026 169.">
   </picture>
 </p>
-<p>Weeks start on Sunday. Totals for partial weeks and months cover only the dates shown. My current streak is 2 days (Dec 28–29, 2026). My longest streak was 29 days (May 18 – Jun 15, 2026).</p>
+<p>Weeks start on Sunday. Totals for partial weeks and months cover only the dates shown. My current streak is 3 days (Dec 28–30, 2026). My longest streak was 29 days (May 18 – Jun 15, 2026).</p>
 <h4>Languages by code size</h4>
 <p>64 of 69 repositories contain code. Percentages use bytes from the default branches of my public and private repositories, excluding TeX.</p>
-<p>Python&nbsp;<strong>35.48%</strong> · TypeScript&nbsp;<strong>22.71%</strong> · HTML&nbsp;<strong>22.48%</strong> · Jupyter Notebook&nbsp;<strong>10.32%</strong> · JavaScript&nbsp;<strong>7.16%</strong> · Other&nbsp;<strong>1.84%</strong></p>
+<p>Python&nbsp;<strong>35.47%</strong> · TypeScript&nbsp;<strong>22.70%</strong> · HTML&nbsp;<strong>22.47%</strong> · Jupyter Notebook&nbsp;<strong>10.32%</strong> · JavaScript&nbsp;<strong>7.16%</strong> · Other&nbsp;<strong>1.87%</strong></p>
 <h4>Projects &amp; tools</h4>
 <p><strong>Vision</strong> · Face ID, presentation attack detection, segmentation, object detection and <a href="https://github.com/Chi-An-Chen/CAFANet">virtual try-on</a>.</p>
 <p><strong>Applied AI</strong> · <a href="https://chi-an-chen.github.io/personal-website/work/#detail-retrieval">Admissions Q&amp;A</a> with retrieval, SQL and APIs on Cloud Run. Separate <a href="https://github.com/Chi-An-Chen/LangChain_RAG">LangChain / LangGraph demo</a>.</p>
-<p><a href="https://github.com/Chi-An-Chen/Chi-An-Chen/tree/main/data">Data snapshot</a> · Dec 30, 2026 · 07:06 UTC+8</p>
+<p><a href="https://github.com/Chi-An-Chen/Chi-An-Chen/tree/main/data">Data snapshot</a> · Dec 31, 2026 · 07:54 UTC+8</p>
 </details>
 
 <!-- profile-widgets:end -->
