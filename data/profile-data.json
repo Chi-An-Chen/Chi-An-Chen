@@ -1,29 +1,29 @@
 {
   "username": "Chi-An-Chen",
   "display_name": "Chi-An Chen",
-  "generated_at": "2026-12-31T03:21:10+00:00",
+  "generated_at": "2026-12-31T09:01:53+00:00",
   "repository_count": 70,
-  "public_count": 19,
-  "private_count": 51,
+  "public_count": 20,
+  "private_count": 50,
   "fork_count": 0,
   "archived_count": 0,
   "repositories_with_code": 65,
   "includes_private": true,
-  "total_bytes": 384071680,
+  "total_bytes": 384617627,
   "languages": [
     {
       "name": "Python",
-      "bytes": 134400045,
+      "bytes": 134504407,
       "repositories": 62
     },
     {
       "name": "TypeScript",
-      "bytes": 86069768,
+      "bytes": 86372615,
       "repositories": 3
     },
     {
       "name": "HTML",
-      "bytes": 85123213,
+      "bytes": 85123231,
       "repositories": 21
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 27133319,
+      "bytes": 27210709,
       "repositories": 19
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "name": "CSS",
-      "bytes": 1859154,
+      "bytes": 1917234,
       "repositories": 16
     },
     {
@@ -53,8 +53,8 @@
     },
     {
       "name": "Shell",
-      "bytes": 518681,
-      "repositories": 28
+      "bytes": 521048,
+      "repositories": 29
     },
     {
       "name": "Rust",
@@ -123,8 +123,8 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 26222,
-      "repositories": 1
+      "bytes": 27105,
+      "repositories": 2
     },
     {
       "name": "PowerShell",
