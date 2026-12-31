@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { themes } from './widget_theme.mjs';
 import { generate, layouts } from './render_widgets.mjs';
 
 const block = '<!-- profile-widgets:start -->\n<!-- profile-widgets:end -->';
@@ -89,4 +90,61 @@ test('language labels in charts and HTML cannot inject markup', () => {
   assert.match(readme, /C &amp; &lt;test&gt;/);
   assert.match(files['profile.svg'], /C &amp; &lt;test&gt;/);
   assert.doesNotMatch(readme + Object.values(files).join(''), /<test>/);
+});
+
+test('every palette keeps the same readable data in the boards and expanded charts', () => {
+  const day = { length: 1, start: '2026-01-03', end: '2026-01-03' };
+  const active = {
+    ...empty,
+    days: [{ date: day.start, count: 8 }],
+    monthly: [{ month: '2026-01', total: 8 }],
+    total_contributions: 8,
+    active_days: 1,
+    avg_per_active_day: 8,
+    current_streak: day,
+    longest_streak: day,
+  };
+  const code = { ...profile, languages: [{ name: 'Python', bytes: 50 }] };
+  const expected = generate(active, code, block);
+  const labels = (svg) =>
+    Array.from(svg.matchAll(/<(text|title|desc)\b[^>]*>(.*?)<\/\1>/gs), (m) => m[2].replace(/<[^>]+>/g, ''));
+  for (const theme of Object.values(themes)) {
+    const { files, readme } = generate(active, code, block, theme);
+    assert.equal(readme, expected.readme);
+    for (const [name, svg] of Object.entries(files)) {
+      assert.deepEqual(labels(svg), labels(expected.files[name]), name);
+      for (const color of theme.week) assert.ok(svg.includes(color), name);
+      if (name.includes('-static')) assert.doesNotMatch(svg, /@keyframes/);
+    }
+  }
+});
+
+test('ink, annotations and legend markers contrast with each glass base in both modes', () => {
+  function luminance(hex) {
+    const [r, g, b] = hex
+      .slice(1)
+      .match(/../g)
+      .map((pair) => {
+        const v = parseInt(pair, 16) / 255;
+        return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4;
+      });
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+  for (const [name, theme] of Object.entries(themes)) {
+    const labels = [theme.ink, theme.muted, theme.week, theme.day];
+    for (const i of [0, 1]) {
+      assert.equal(new Set(theme.code.map((pair) => pair[i])).size, 6);
+      for (const bg of theme.pane) {
+        for (const fg of [...labels, theme.wave, ...theme.code]) {
+          const a = luminance(bg[i]),
+            b = luminance(fg[i]);
+          const ratio = (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+          assert.ok(
+            ratio >= (labels.includes(fg) ? 4.5 : 3),
+            name + ' ' + fg[i] + ' on ' + bg[i] + ' ' + ratio,
+          );
+        }
+      }
+    }
+  }
 });

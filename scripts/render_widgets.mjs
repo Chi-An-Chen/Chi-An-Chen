@@ -46,12 +46,12 @@ const links = [
   '<strong>Research</strong> &nbsp; <a href="https://chi-an-chen.github.io/personal-website/work/#detail-veritool">VeriTool</a> &nbsp; <a href="https://chi-an-chen.github.io/personal-website/work/#detail-crop">CROP</a>',
 ];
 
-export function generate(contrib, profile, readme) {
+export function generate(contrib, profile, readme, theme) {
   const data = prepare(contrib, profile, process.env.GH_PROFILE_USER || 'Chi-An-Chen');
-  const { markdown, files } = details({ ...data, contrib, profile });
+  const { markdown, files } = details({ ...data, contrib, profile }, theme);
   for (const [name, width] of layouts) {
-    files[name + '.svg'] = renderBoard(data, width);
-    files[name + '-static.svg'] = renderBoard(data, width, false);
+    files[name + '.svg'] = renderBoard(data, width, true, theme);
+    files[name + '-static.svg'] = renderBoard(data, width, false, theme);
   }
   for (const [file, svg] of Object.entries(files)) {
     if (!/^[a-z-]+\.svg$/.test(file) || /NaN|Infinity|undefined|<script|foreignObject|\son\w+\s*=/i.test(svg)) {

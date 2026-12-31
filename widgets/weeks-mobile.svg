@@ -1,14 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="344" height="308" viewBox="0 0 344 308" role="img" aria-labelledby="title">
 <title id="title">Apr 12–18, 2026, 159 contributions. Sun 24, Mon 48, Tue 25, Wed 21, Thu 19, Fri 10, Sat 12. Nov 22–28, 2026, 97 contributions. Sun 0, Mon 8, Tue 82, Wed 0, Thu 0, Fri 7, Sat 0.</title>
 <style>
-svg{background:#0d1117}
-text{font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;fill:#d9e4ef}
-.number,.heading{font-weight:600}.heading{font-size:15px}.weekday{font-size:12px;fill:#afc1cf}
-.axis{stroke:#afc1cf;stroke-opacity:.45}.week{fill:#71e6cb}.day{fill:#ffab88}.month{fill:#76b0ff}
-@media(prefers-color-scheme:light){
-svg{background:#fff}text{fill:#253746}.weekday{fill:#455b6a}.axis{stroke:#455b6a}
-.week{fill:#00766a}.day{fill:#ba481e}.month{fill:#4279ca}
-}
+text{font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.number,.heading{font-weight:600}.heading{font-size:15px}.weekday{font-size:12px}
+.axis{stroke-opacity:.45}
+svg{background:#0d1117}text{fill:#f5f4f1}.weekday{fill:#bcbcc1}.axis{stroke:#bcbcc1}
+.week{fill:#d1d8df}.day{fill:#ffa288}.month{fill:#a5b2bf}
+@media(prefers-color-scheme:light){svg{background:#fff}text{fill:#232326}.weekday{fill:#55555a}.axis{stroke:#55555a}
+.week{fill:#414e5d}.day{fill:#a53a21}.month{fill:#526476}}
 </style>
 <g transform="translate(0 0)" class="week">
 <text x="3" y="17" class="heading" text-anchor="start">Apr 12–18, 2026</text>

@@ -1,3 +1,4 @@
+import { profileTheme } from './widget_theme.mjs';
 // The two expandable sections are plain GitHub HTML. The charts are standalone
 // images because GitHub strips inline SVG and styles from repository READMEs.
 const assets = 'https://raw.githubusercontent.com/Chi-An-Chen/Chi-An-Chen/main/widgets';
@@ -26,18 +27,20 @@ function dateRange(start, end, year = true) {
   return `${dateLabel(start, false)}–${Number(end.slice(8))}${year ? ', ' + end.slice(0, 4) : ''}`;
 }
 
-function svg(width, height, title, content) {
+function svg(width, height, title, content, theme) {
+  const colors = (i) => {
+    const { ink, muted, week, day, contour } = theme;
+    return `svg{background:${i ? '#fff' : '#0d1117'}}text{fill:${ink[i]}}.weekday{fill:${muted[i]}}.axis{stroke:${muted[i]}}
+.week{fill:${week[i]}}.day{fill:${day[i]}}.month{fill:${contour[i]}}`;
+  };
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title">
 <title id="title">${escape(title)}</title>
 <style>
-svg{background:#0d1117}
-text{font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;fill:#d9e4ef}
-.number,.heading{font-weight:600}.heading{font-size:15px}.weekday{font-size:12px;fill:#afc1cf}
-.axis{stroke:#afc1cf;stroke-opacity:.45}.week{fill:#71e6cb}.day{fill:#ffab88}.month{fill:#76b0ff}
-@media(prefers-color-scheme:light){
-svg{background:#fff}text{fill:#253746}.weekday{fill:#455b6a}.axis{stroke:#455b6a}
-.week{fill:#00766a}.day{fill:#ba481e}.month{fill:#4279ca}
-}
+text{font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.number,.heading{font-weight:600}.heading{font-size:15px}.weekday{font-size:12px}
+.axis{stroke-opacity:.45}
+${colors(0)}
+@media(prefers-color-scheme:light){${colors(1)}}
 </style>
 ${content}
 </svg>\n`;
@@ -47,7 +50,7 @@ function label(x, y, text, style = '', anchor = 'start') {
   return `<text x="${round(x)}" y="${round(y)}" class="${style}" text-anchor="${anchor}">${escape(text)}</text>`;
 }
 
-function weekChart(weeks, max, alt, mobile) {
+function weekChart(weeks, max, alt, mobile, theme) {
   const width = mobile ? 344 : 840;
   const panel = mobile ? width : (width - 32) / 2;
   const height = 144;
@@ -76,10 +79,10 @@ ${label(panel - 3, 17, contributions(total), 'heading', 'end')}
 ${bars.join('\n')}
 </g>`;
   });
-  return svg(width, mobile && weeks.length === 2 ? height * 2 + 20 : height, alt, charts.join('\n'));
+  return svg(width, mobile && weeks.length === 2 ? height * 2 + 20 : height, alt, charts.join('\n'), theme);
 }
 
-function monthChart(months, max, alt, mobile) {
+function monthChart(months, max, alt, mobile, theme) {
   const width = mobile ? 344 : 840;
   const row = 22;
   const barWidth = width - 100 - Math.max(34, number(max).length * 9);
@@ -92,7 +95,7 @@ function monthChart(months, max, alt, mobile) {
       label(width - 3, y + 16, number(total), 'number', 'end')
     );
   });
-  return svg(width, months.length * row, alt, bars.join('\n'));
+  return svg(width, months.length * row, alt, bars.join('\n'), theme);
 }
 
 function picture(name, alt) {
@@ -180,7 +183,7 @@ function languageLegend({ list, stats }) {
 <p>${items.join(' · ')}</p>`;
 }
 
-export function details(model) {
+export function details(model, theme = profileTheme) {
   const { days, weekly, months, stats, peakDay, peakWeek, weekOfDay, peakMonth } = model;
   const weeks = [weekly[peakWeek]];
   if (weekOfDay !== peakWeek) weeks.push(weekly[weekOfDay]);
@@ -193,12 +196,14 @@ export function details(model) {
     )
     .join(' ');
   const monthAlt =
-    'Monthly contributions. ' + months.map((m) => `${monthYear(m.month)} ${number(m.total)}`).join(', ') + '.';
+    'Monthly contributions. ' +
+    months.map((m) => `${monthYear(m.month)} ${number(m.total)}`).join(', ') +
+    '.';
   const files = {};
   for (const mobile of [false, true]) {
     const suffix = mobile ? '-mobile.svg' : '.svg';
-    files['weeks' + suffix] = weekChart(weeks, days[peakDay].count, weekAlt, mobile);
-    files['months' + suffix] = monthChart(months, months[peakMonth].total, monthAlt, mobile);
+    files['weeks' + suffix] = weekChart(weeks, days[peakDay].count, weekAlt, mobile, theme);
+    files['months' + suffix] = monthChart(months, months[peakMonth].total, monthAlt, mobile, theme);
   }
   const range = dateRange(days[0].date, days.at(-1).date);
   const active =
